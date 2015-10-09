@@ -4,7 +4,7 @@ This [introduction](http://wiki.ros.org/ROS/Introduction) will help getting a ba
 
 To get a better understanding of the [Computation graph](http://wiki.ros.org/ROS/Concepts#ROS_Computation_Graph_Level) (which is the core) some hands on examples and visualization will be very useful. ROS community provides a very good set of [tutorials](http://wiki.ros.org/ROS/Tutorials) to get started, for the purpose of this tutorial we stick to a small subset of these tutorials just to get an understanding and feeling for ROS.
 
-The linux distribution provided has ROS installed and configured, [this]() repository can be used to run the exercises and play around. 
+The linux distribution provided has ROS installed and configured, [this](https://github.com/ashfaqfarooqui/ROSTutorials) repository can be used to run the exercises and play around. 
 
 On first time running you may be required to create the working directory and source it, this can be done by using the following commands( Open the terminal using ```ctrl+alt+T``` Copy paste these lines onto the terminal):
 
