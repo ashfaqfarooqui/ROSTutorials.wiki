@@ -1,6 +1,6 @@
 The idea of this tutorial is to get an understanding of what ROS is and its basic concepts and features it provides.
  
-This [introduction](http://wiki.ros.org/ROS/Introduction) will help getting a basic overview and objectives of ROS, and the basic concepts and terminologies user in ROS can be understood [here](http://wiki.ros.org/ROS/Concepts]). 
+This [introduction](http://wiki.ros.org/ROS/Introduction) will help getting a basic overview and objectives of ROS, and the basic concepts and terminologies user in ROS can be understood [here](http://wiki.ros.org/ROS/Concepts). 
 
 To get a better understanding of the [Computation graph](http://wiki.ros.org/ROS/Concepts#ROS_Computation_Graph_Level) (which is the core) some hands on examples and visualization will be very useful. ROS community provides a very good set of [tutorials](http://wiki.ros.org/ROS/Tutorials) to get started, for the purpose of this tutorial we stick to a small subset of these tutorials just to get an understanding and feeling for ROS.
 
