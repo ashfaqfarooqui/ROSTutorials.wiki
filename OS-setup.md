@@ -1,4 +1,4 @@
-The [linux distribution](https://chalmersuniversity.box.com/s/hcak52y8bgjhv8n4kfyfcsw6sjr3ig8t) provided has ROS installed and configured, [this](https://github.com/ashfaqfarooqui/ROSTutorials) repository can be used to run the exercises and play around. 
+The [linux distribution](https://chalmersuniversity.box.com/s/hcak52y8bgjhv8n4kfyfcsw6sjr3ig8t) has ROS installed and configured, [this](https://github.com/ashfaqfarooqui/ROSTutorials) repository can be used to run the exercises and play around. 
 
 When running the linux distribution the first time it is required to create the working directory and source it, this can be done by using the following commands( Open the terminal using ```ctrl+alt+T``` Copy paste these lines onto the terminal):
 
