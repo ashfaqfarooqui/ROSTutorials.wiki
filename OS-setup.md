@@ -14,6 +14,11 @@ sh -c "echo \"source ~/catkin_ws/install/setup.bash\" >> ~/.bashrc"
 sh -c "echo \"export ROS_MASTER_URI=http://localhost:11311\" >> ~/.bashrc"
 sh -c "echo \"export ROS_HOSTNAME=localhost\" >> ~/.bashrc"
 
+echo "[Cloning repository]"
+cd ~/catkin_ws/src/
+git clone https://github.com/ashfaqfarooqui/ROSTutorials
+cd ~/catkin_ws/
+catkin_make install
 ```
 
 To compile and install the code go to the ```cd ~/catkin_ws``` folder and run ```catkin_make --install```.
